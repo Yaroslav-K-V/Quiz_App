@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Like Kahoo!!</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <div class="screen">
+    <h1 class="logo">Like<span>Kahoo!!</span></h1>
+    <div class="card">
+      <h2>Available topics for Quiz</h2>  
+      <div class="selection-section">
+        <button class="topic-btn"> HTML/CSS/JS </button>
+        <button class="topic-btn"> JS</button>
+        <button class="topic-btn"> HTML/CSS</button>
+      </div>
+        <button class="start-btn" id="startBtn" disabled>Start Quiz</button>
+    </div>
+    
+    <div class="nav-row">
+      <button class="nav-btn" onclick="document.location='index.html'">← Back</button>
+      <span class="nav-indicator">2 / 2</span>
+      <span class="nav-btn nav-btn--disabled">Next →</span>
+    </div>
+  </div>
+
+  <script src="data/data.js"></script>
+  <script src="scripts/helpers.js"></script>
+  <script src="scripts/selection.js"></script>
+</body>
+</html>

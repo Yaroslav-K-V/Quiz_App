@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Like Kahoo!!</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <div class="screen">
+    <h1 class="logo">Like<span>Kahoo!!</span></h1>
+
+    <div class="card results-card">
+      <h1 class="winner-announcement" id="winnerAnnouncement"></h1>
+
+      <ol class="leaderboard" id="leaderboard"></ol>
+
+      <div class="results-actions">
+        <button class="start-btn" id="newGameBtn">New Game</button>
+        <button class="start-btn review-btn" id="reviewBtn">Review</button>
+      </div>
+
+      <div class="review-panel" id="reviewPanel" hidden></div>
+    </div>
+  </div>
+
+  <script src="scripts/helpers.js"></script>
+  <script src="scripts/results.js"></script>
+</body>
+</html>

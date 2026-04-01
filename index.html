@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Like Kahoo!!</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <div class="screen">
+    <h1 class="logo">Like<span>Kahoo!!</span></h1>
+
+    <div class="card">
+      <h2>Amount of players</h2>
+
+      <div class="player-buttons">
+        <button class="player-btn" data-count="1">1</button>
+        <button class="player-btn" data-count="2">2</button>
+        <button class="player-btn" data-count="3">3</button>
+        <button class="player-btn" data-count="4">4</button>
+      </div>
+
+      <div class="difficulty-section" id="difficultySection" hidden>
+        <h2>Questions per player</h2>
+        <div class="diff-buttons">
+          <button class="diff-btn" data-count="3">3</button>
+          <button class="diff-btn" data-count="4">4</button>
+          <button class="diff-btn" data-count="5">5</button>
+        </div>
+      </div>
+      <button class="start-btn" id="startBtn" onclick="document.location='selection.html'">Start Game</button>
+    </div>
+
+    <div class="nav-row">
+      <span class="nav-btn nav-btn--disabled">← Back</span>
+      <span class="nav-indicator">1 / 2</span>
+      <button class="nav-btn" onclick="document.location='selection.html'">Next →</button>
+    </div>
+  </div>
+
+  <script src="scripts/helpers.js"></script>
+  <script src="scripts/index.js"></script>
+</body>
+</html>

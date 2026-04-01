@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Like Kahoo!!</title>
+  <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+
+  <div class="screen">
+    <div class="player-banner" id="playerBanner">
+      It's <span id="bannerPlayerName"></span>'s turn
+    </div>
+
+    <div class="card question-card">
+      <div class="timer-row">
+        <span id="timerText" class="timer-text">15</span>
+        <div class="timer-bar-track">
+          <div class="timer-bar-fill" id="timerBarFill"></div>
+        </div>
+      </div>
+
+      <p class="question-text" id="questionText"></p>
+
+      <div class="answers-grid" id="answersGrid">
+        <button class="answer-btn" data-index="0"></button>
+        <button class="answer-btn" data-index="1"></button>
+        <button class="answer-btn" data-index="2"></button>
+        <button class="answer-btn" data-index="3"></button>
+      </div>
+
+      <button class="start-btn submit-btn" id="submitBtn" disabled>Submit</button>
+    </div>
+  </div>
+
+  <script src="scripts/helpers.js"></script>
+  <script src="scripts/question.js"></script>
+</body>
+</html>
